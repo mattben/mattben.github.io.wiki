@@ -3,7 +3,7 @@ Web                     | ESGF            | UVCDAT           | PCMDI           |
 [aims-site][aims]       | wiki cleanup    | [usage][usage] ^ | publications ^# | [wiki][entwiki] | readings
 [esgf-site][esite]      | installer page  | live UI ^$       |                 |                 | quizzes 
 [esgf-askbot][ebot] ^   | pre installer ^ | - live           |                 |                 | homework
-[esgf-wiki][ewiki]      | [cog][cog] ^$   | - test bed       | | | [project][pro] / publication][data]
+[esgf-wiki][ewiki]      | [cog][cog] ^$   | - test bed       | | | [project][pro] / [publication][data]
 [uvcdat-site][usite]    | vms             | - metrics        |
 [uvcdat-askbot][ubot] ^ |                 | - diagnostics    |
 [uvcdat-wiki][uwiki]    |
