@@ -3,7 +3,7 @@ Web                     | ESGF            | UVCDAT           | PCMDI           |
 [aims-site][aims]       | wiki cleanup    | [usage][usage] ^ | publications ^# | [wiki][entwiki] | readings
 [esgf-site][esite]      | installer page  | live UI ^$       |                 |                 | quizzes 
 [esgf-askbot][ebot] ^   | pre installer ^ | - live           |                 |                 | homework
-[esgf-wiki][ewiki]      | [cog][cog] ^$   | - test bed       | | | [project][pro] / [publication][data]
+[esgf-wiki][ewiki]      | [cog][cog] ^$   | - test bed       | | | [project][pro] / [publication][data] #
 [uvcdat-site][usite]    | vms             | - metrics        |
 [uvcdat-askbot][ubot] ^ |                 | - diagnostics    |
 [uvcdat-wiki][uwiki]    |
@@ -13,7 +13,6 @@ Web                     | ESGF            | UVCDAT           | PCMDI           |
   * [django][django] / python ^
   * [selenium][selenium] / [robot][robot] $
   * publish #
-  * grad school
   
 **Selenium** *automates browsers. That's it. What you do with that power is entirely up to you. Primarily it is for automating web applications for testing purposes, but is certainly not limited to just that. Boring web-based administration tasks can (and should!) also be automated as well.*  
   
