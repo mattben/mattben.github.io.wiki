@@ -1,9 +1,9 @@
-Web                     | ESGF            | UVCDAT           | PCMDI           | Enterprise
----                     | ---             | ---              | ---             | --- 
-[aims-site][aims]       | wiki cleanup    | [usage][usage] ^ | publications ^# | [wiki][entwiki]
-[esgf-site][esite]      | installer page  | live UI ^$       |
-[esgf-askbot][ebot] ^   | pre installer ^ | - live           |
-[esgf-wiki][ewiki]      | [cog][cog] ^$   | - test bed       | 
+Web                     | ESGF            | UVCDAT           | PCMDI           | Enterprise      | UC Davis
+---                     | ---             | ---              | ---             | ---             | ---
+[aims-site][aims]       | wiki cleanup    | [usage][usage] ^ | publications ^# | [wiki][entwiki] | readings
+[esgf-site][esite]      | installer page  | live UI ^$       |                 |                 | quizzes 
+[esgf-askbot][ebot] ^   | pre installer ^ | - live           |                 |                 | homework
+[esgf-wiki][ewiki]      | [cog][cog] ^$   | - test bed       | | | [project][pro] / publication][data]
 [uvcdat-site][usite]    | vms             | - metrics        |
 [uvcdat-askbot][ubot] ^ |                 | - diagnostics    |
 [uvcdat-wiki][uwiki]    |
@@ -30,6 +30,8 @@ Web                     | ESGF            | UVCDAT           | PCMDI           |
 [cog]: http://earthsystemcog.org
 [usage]: https://uvcdat.llnl.gov/UVCDATUsage
 [entwiki]: http://cssefwiki.llnl.gov
+[data]: http://2014.msrconf.org
+[pro]: https://github.com/mattben/ecs260/wiki
 [django]: https://www.djangoproject.com
 [selenium]: http://docs.seleniumhq.org
 [robot]: http://robotframework.org
