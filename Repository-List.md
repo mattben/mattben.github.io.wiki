@@ -29,46 +29,41 @@
 * bootstrap - open source projects website styling
 * publications-site - a site to track publications
 
+###esgf (3)
+* esgf-installer  
+* esgf-security  
+* esgf-web-fe
 
-esgf (3)
+###uvcdat (2)
+* usage  
+* doutriaux1/CMIP5splices
 
-    esgf-installer  
-    esgf-security  
-    esgf-web-fe
-
-uvcdat (2)
-
-    usage  
-    doutriaux1/CMIP5splices
-
-csus (1)
-
-    cslug-site  
+###csus (1)
+* cslug-site  
     
-Stared (not forked)
-
-    suan/vim-instant-markdown 
-    petrockblog/RetroPie-Setup
-    ehynds/jquery-ui-multiselect-widget
-    twbs/bootstrap
-    skoh-fley/hello_genetics    
-    nnnick/Chart.js
-    humiaozuzu/dot-vimrc
-    vim-scripts/vimwiki
-    carlhuda/janus
-    mxcl/homebrew
-    scrooloose/nerdtree
-    suan/vim-instant-markdown
-    petrockblog/RetroPie-Setup
-    mxcl/homebrew
-    twitter/bootstrap  
-    mbostock/d3  
-    thoughtbot/dotfiles   
-    paulirish/infinite-scroll  
-    russplaysguitar/make_pdf   
-    scrooloose/nerdtree  
-    gavinmbell/bash_resource  
-    ASKBOT/askbot-devel
-    auzigog/hyde-bootstrap (aims)
-    yanickrochon/jquery.uix.multiselect
-    michael/multiselect
+###Stared (not forked)
+* suan/vim-instant-markdown 
+* petrockblog/RetroPie-Setup
+* ehynds/jquery-ui-multiselect-widget
+* twbs/bootstrap
+* skoh-fley/hello_genetics    
+* nnnick/Chart.js
+* humiaozuzu/dot-vimrc
+* vim-scripts/vimwiki
+* carlhuda/janus
+* mxcl/homebrew
+* scrooloose/nerdtree
+* suan/vim-instant-markdown
+* petrockblog/RetroPie-Setup
+* mxcl/homebrew
+* twitter/bootstrap  
+* mbostock/d3  
+* thoughtbot/dotfiles   
+* paulirish/infinite-scroll  
+* russplaysguitar/make_pdf   
+* scrooloose/nerdtree  
+* gavinmbell/bash_resource  
+* ASKBOT/askbot-devel
+* auzigog/hyde-bootstrap (aims)
+* yanickrochon/jquery.uix.multiselect
+* michael/multiselect
