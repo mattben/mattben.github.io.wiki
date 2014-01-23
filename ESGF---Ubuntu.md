@@ -1,4 +1,4 @@
-##installing an ESGF node on ubuntu 13.04 64bit (VMware Mac 10.7.5)
+##installing an ESGF node on ubuntu 13.04 64bit
 
 VMware tools for ubuntu <http://www.liberiangeek.net/2013/03/how-to-quickly-install-vmware-tools-in-ubuntu-13-04-raring-ringtail/>
 
