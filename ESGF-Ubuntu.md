@@ -3,7 +3,7 @@
 VMware tools for ubuntu <http://www.liberiangeek.net/2013/03/how-to-quickly-install-vmware-tools-in-ubuntu-13-04-raring-ringtail/>
 
 #prerequisites 
-esgf - <http://esgf.org/wiki/ESGFNode/FAQ#What_do_I_need_on_my_system_before_I_install.3F/>    
+esgf - <https://github.com/ESGF/esgf.github.io/wiki/ESGFNode%7CFAQ>    
 uvcdat - <https://github.com/UV-CDAT/uvcdat/wiki/System-Requirements/>
 * git fortune-mod bash-completion curl ack ctags ruby rake
 * vim emacs autoconf bison file flex gcc gettext libtool
@@ -77,4 +77,3 @@ for a devel machine add --devel
 good luck!
 More to come
 All is fun in Linux and linkers
-
