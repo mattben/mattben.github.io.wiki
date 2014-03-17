@@ -10,6 +10,7 @@
 * move all uvcdat software (site, packages, usage) from current uvcdat to aims 1 and 2
 * point all uvcdat links to new server
 * backup and take down uvcdat vm
+* stand up askbot on aims1 for uvcdat
 * admin support for acme wiki
 * publications site
 * maintain aims software documentation on all the wikis
