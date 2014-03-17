@@ -1,23 +1,21 @@
-* [aims-site](http://aims.llnl.gov)
-* [esgf-site](https://esgf.org)
-  - need to add award content
-* [esgf-wiki](https://esgf.org/wiki)
-  - I'm adding content and cleaning up when I can
-* esgf-askbot
-  - Stephen P is attempting to get a clean install up and running
-* [uvcdat-site](http://uvcdat.llnl.gov)
-  - has a large todo list to finish cleaning up site
-* [uvcdat-wiki](https://github.com/UV-CDAT/uvcdat/wiki)
-* uvcdat-askbot
-  - waiting for aims1 to be on green
-* uvcdat-usage
-  - waiting for aims1 to be on green
-* publication-site
-  - Renata showed me Drupal CMS
-  - http://kitt.llnl.gov is under active development
-* acme-site
-  - waiting for acme-ui.ornl.gov
-* [acme-wiki](http://cssefwiki.llnl.gov/tiki-index.php)
+* aims2 esgf install
+* moving trac from helene to helene-backup
+* CF website & CF documents
+* pcmdi11 re install
+* acme complete akuna integration
+* acme setup GO user sessions
+* pcmdi9 admin / questions answering
+* adding content to uvcdat / aims / esgf sites
+* need to set up aims1 and aims2
+* move all uvcdat software (site, packages, usage) from current uvcdat to aims 1 and 2
+* point all uvcdat links to new server
+* backup and take down uvcdat vm
+* admin support for acme wiki
+* publications site
+* maintain aims software documentation on all the wikis
+* presentation / publications 
+* take another grad class in the fall quarter
+* all other duties assigned.
 
 ---
   
