@@ -1,19 +1,40 @@
 * aims2 esgf install
+  * http://aims2.llnl.gov/esgf-node-manager
+* recover artifactory jar files off of esgf vm
 * moving trac from helene to helene-backup
+  * https://www2-pcmdi.llnl.gov/trac
 * CF website & CF documents
+  * old - http://cf-pcmdi.llnl.gov
+  * new - cf-convention.github.io
+  * repo - https://github.com/cf-convention
 * pcmdi11 re install
+  * http://pcmdi11.llnl.gov
+* work with Elo and John to stand up acme site at oral
+  * http://acme-ui.ornl.gov
 * acme complete akuna integration
+  * repo - https://github.com/aims-group/acme-site
 * acme setup GO user sessions
+  * repo - https://github.com/aims-group/acme-site
+  * code - https://github.com/globusonline/python-nexus-client
 * pcmdi9 admin / questions answering
+  * email list admin with Jeff 
 * adding content to uvcdat / aims / esgf sites
+  * http://uv-cdat.org
+  * http://esgf.org
+  * http://aims.llnl.gov
 * need to set up aims1 and aims2
 * move all uvcdat software (site, packages, usage) from current uvcdat to aims 1 and 2
 * point all uvcdat links to new server
 * backup and take down uvcdat vm
+* back up and take down esgf vm
 * stand up askbot on aims1 for uvcdat
+* talk with Stephen about standing up askbot for esgf
 * admin support for acme wiki
+  * http://cssefwiki.llnl.gov/tiki-index.php
 * publications site
+  * repo - https://github.com/aims-group/publications-site
 * maintain aims software documentation on all the wikis
+  * http://aims.llnl.gov/wiki
 * presentation / publications 
 * take another grad class in the fall quarter
 * all other duties assigned.
