@@ -1,4 +1,4 @@
-* aims2 esgf install
+* debug aims2 esgf install (running but not accessible)
   * http://aims2.llnl.gov/esgf-node-manager
 * ~~recover artifactory jar files off of esgf vm~~
   * http://kitt.llnl.gov/artifactory-2.3.1
@@ -28,6 +28,8 @@
 * point all uvcdat links to new server
 * backup and take down uvcdat vm
 * back up and take down esgf vm
+* back up and take down helene
+* back up and take down helene-backup vm
 * stand up askbot on aims1 for uvcdat
 * talk with Stephen about standing up askbot for esgf
 * admin support for acme wiki
@@ -37,6 +39,7 @@
 * maintain aims software documentation on all the wikis
   * http://aims.llnl.gov/wiki
 * presentation / publications 
+  * CSU Chico CS LLNL Sponsored Lunch (planning)
 * take another grad class in the fall quarter
 * all other duties assigned.
 
