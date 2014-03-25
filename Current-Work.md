@@ -1,7 +1,8 @@
 * aims2 esgf install
   * http://aims2.llnl.gov/esgf-node-manager
-* recover artifactory jar files off of esgf vm
-* moving trac from helene to helene-backup
+* ~~recover artifactory jar files off of esgf vm~~
+  * http://kitt.llnl.gov/artifactory-2.3.1
+* moving trac from helene to kitt
   * https://www2-pcmdi.llnl.gov/trac
 * CF website & CF documents
   * old - http://cf-pcmdi.llnl.gov
