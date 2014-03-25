@@ -1,28 +1,13 @@
-* debug aims2 esgf install (running but not accessible)
-  * http://aims2.llnl.gov/esgf-node-manager
-* ~~recover artifactory jar files off of esgf vm~~
-  * http://kitt.llnl.gov/artifactory-2.3.1
-* moving trac from helene to kitt
-  * https://www2-pcmdi.llnl.gov/trac
-* CF website & CF documents
-  * old - http://cf-pcmdi.llnl.gov
-  * new - cf-convention.github.io
-  * repo - https://github.com/cf-convention
-* pcmdi11 re install
-  * http://pcmdi11.llnl.gov
-* work with Elo and John to stand up acme site at oral
-  * http://acme-ui.ornl.gov
-* acme complete akuna integration
-  * repo - https://github.com/aims-group/acme-site
-* acme setup GO user sessions
-  * repo - https://github.com/aims-group/acme-site
-  * code - https://github.com/globusonline/python-nexus-client
-* pcmdi9 admin / questions answering
-  * email list admin with Jeff 
-* adding content to uvcdat / aims / esgf sites
-  * http://uv-cdat.org
-  * http://esgf.org
-  * http://aims.llnl.gov
+* debug [aims2] esgf install (running but not accessible)
+* ~~recover artifactory jar files off of esgf vm~~ [artifactory]
+* moving [trac] from helene to kitt
+* CF website & CF documents - [old] | [new] | [repo]
+* [pcmdi11] re install 
+* work with Elo and John to stand up [acme] site at oral
+* acme complete akuna integration - [repo][acme-repo]
+* acme setup GO user sessions - [repo][acme-repo] | [code]
+* pcmdi9 admin / questions answering (with Jeff)
+* adding content to [uvcdat] / [aims] / [esgf] sites
 * need to set up aims1 and aims2
 * move all uvcdat software (site, packages, usage) from current uvcdat to aims 1 and 2
 * point all uvcdat links to new server
@@ -32,12 +17,9 @@
 * back up and take down helene-backup vm
 * stand up askbot on aims1 for uvcdat
 * talk with Stephen about standing up askbot for esgf
-* admin support for acme wiki
-  * http://cssefwiki.llnl.gov/tiki-index.php
-* publications site
-  * repo - https://github.com/aims-group/publications-site
-* maintain aims software documentation on all the wikis
-  * http://aims.llnl.gov/wiki
+* admin support for [acme wiki][awiki]
+* publications site - [repo][prepo]  
+* maintain aims software documentation on all the projects on our [wiki][aimswiki]
 * presentation / publications 
   * CSU Chico CS LLNL Sponsored Lunch (planning)
 * take another grad class in the fall quarter
@@ -54,10 +36,13 @@
 ---
    
 [aims]: http://aims.llnl.gov
+[aims2]: http://aims2.llnl.gov/esgf-node-manager
 [esite]: http://esgf.org
+[esgf]: http://esgf.org
 [ebot]: http://askbot.esgf.org
 [ewiki]: https://github.com/ESGF/esgf.github.io/wiki
 [usite]: http://uvcdat.llnl.gov
+[uvcdat]: http://uvcdat.llnl.gov
 [ubot]: http://askbot-uvcadt.lllnl.gov
 [uwiki]: https://github.com/UV-CDAT/uvcdat/wiki
 [webs]: https://github.com/aims-group/webshooter/wiki
@@ -70,3 +55,15 @@
 [selenium]: http://docs.seleniumhq.org
 [robot]: http://robotframework.org
 [bootstrap]: http://getbootstrap.com
+[artifactory]: http://kitt.llnl.gov/artifactory-2.3.1
+[trac]: https://www2-pcmdi.llnl.gov/trac
+[old]: http://cf-pcmdi.llnl.gov
+[new]: cf-convention.github.io
+[repo]: https://github.com/cf-convention
+[pcmdi11]: http://pcmdi11.llnl.gov
+[acme]: http://acme-ui.ornl.gov
+[acme-repo]: https://github.com/aims-group/acme-site
+[code]: https://github.com/globusonline/python-nexus-client
+[awiki]: http://cssefwiki.llnl.gov/tiki-index.php
+[prepo]: https://github.com/aims-group/publications-site
+[aimswiki]: http://aims.llnl.gov/wiki
