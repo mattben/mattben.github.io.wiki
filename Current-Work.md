@@ -8,7 +8,7 @@
 * acme setup GO user sessions - [repo][acme-repo] | [code]
 * pcmdi9 admin / questions answering (with Jeff)
 * adding content to [uvcdat] / [aims] / [esgf] sites
-* need to set up aims1 and aims2
+* ~~need to set up aims1 and aims2~~
 * ~~move all uvcdat software (site, packages, usage) from current uvcdat to aims 1~~ Charles
   * ~~point all uvcdat links to new server~~ Charles
   * ~~backup and take down uvcdat vm~~ Charles
