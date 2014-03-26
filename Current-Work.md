@@ -1,4 +1,7 @@
 * debug [aims2] esgf install (running but not accessible)
+* ~~recover artifactory jar files off of esgf vm~~ [artifactory]
+* ~~moving [trac] from helene to kitt~~
+* ~~CF website & CF documents - [old] | [new] | [repo]~~
 * [pcmdi11] re install 
 * work with Elo and John to stand up [acme] site at oral
 * acme complete akuna integration - [repo][acme-repo]
@@ -32,10 +35,6 @@
 
 ---
 
-* ~~recover artifactory jar files off of esgf vm~~ [artifactory]
-* ~~moving [trac] from helene to kitt~~
-* ~~CF website & CF documents - [old] | [new] | [repo]~~
-   
 [aims]: http://aims.llnl.gov
 [aims2]: http://aims2.llnl.gov/esgf-node-manager
 [esite]: http://esgf.org
