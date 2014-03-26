@@ -3,14 +3,14 @@
 * ~~moving [trac] from helene to kitt~~
 * ~~CF website & CF documents - [old] | [new] | [repo]~~
 * ~~[pcmdi11] re install~~ 
-* work with Elo and John to stand up [acme] site at oral  
-  * acme complete akuna integration - [repo][acme-repo]
-  * acme setup GO user sessions - [repo][acme-repo] | [code]
 * ~~need to set up aims1 and aims2~~
 * ~~move all uvcdat software (site, packages, usage) from current uvcdat to aims 1~~ Charles
   * ~~point all uvcdat links to new server~~ Charles
   * ~~backup and take down uvcdat vm~~ Charles
   * ~~stand up askbot on aims1 for uvcdat~~ Charles
+* work with Elo and John to stand up [acme] site at oral  
+  * acme complete akuna integration - [repo][acme-repo]
+  * acme setup GO user sessions - [repo][acme-repo] | [code]
 * back up and take down esgf vm
 * back up and take down helene
 * back up and take down helene-backup vm
