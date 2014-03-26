@@ -1,4 +1,4 @@
-* debug [aims2] esgf install (running but not accessible)
+* ~~debug [aims2] esgf install (running but not accessible)~~ [aims2]
 * ~~recover artifactory jar files off of esgf vm~~ [artifactory]
 * ~~moving [trac] from helene to kitt~~
 * ~~CF website & CF documents - [old] | [new] | [repo]~~
@@ -9,13 +9,13 @@
 * pcmdi9 admin / questions answering (with Jeff)
 * adding content to [uvcdat] / [aims] / [esgf] sites
 * need to set up aims1 and aims2
-* move all uvcdat software (site, packages, usage) from current uvcdat to aims 1 and 2
-* point all uvcdat links to new server
-* backup and take down uvcdat vm
+* ~~move all uvcdat software (site, packages, usage) from current uvcdat to aims 1~~ Charles
+  * ~~point all uvcdat links to new server~~ Charles
+  * ~~backup and take down uvcdat vm~~ Charles
+  * ~~stand up askbot on aims1 for uvcdat~~ Charles
 * back up and take down esgf vm
 * back up and take down helene
 * back up and take down helene-backup vm
-* stand up askbot on aims1 for uvcdat
 * talk with Stephen about standing up askbot for esgf
 * admin support for [acme wiki][awiki]
 * publications site - [repo][prepo]  
