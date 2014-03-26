@@ -2,7 +2,7 @@
 * ~~recover artifactory jar files off of esgf vm~~ [artifactory]
 * ~~moving [trac] from helene to kitt~~
 * ~~CF website & CF documents - [old] | [new] | [repo]~~
-* [pcmdi11] re install 
+* ~~[pcmdi11] re install~~ 
 * work with Elo and John to stand up [acme] site at oral
 * acme complete akuna integration - [repo][acme-repo]
 * acme setup GO user sessions - [repo][acme-repo] | [code]
@@ -21,7 +21,7 @@
 * publications site - [repo][prepo]  
 * maintain aims software documentation on all the projects on our [wiki][aimswiki]
 * presentation / publications 
-  * CSU Chico CS LLNL Sponsored Lunch (planning)
+  * CSU Chico CS LLNL Sponsored Lunch (contact in August)
 * take another grad class in the fall quarter
 * all other duties assigned.
 
