@@ -3,11 +3,9 @@
 * ~~moving [trac] from helene to kitt~~
 * ~~CF website & CF documents - [old] | [new] | [repo]~~
 * ~~[pcmdi11] re install~~ 
-* work with Elo and John to stand up [acme] site at oral
-* acme complete akuna integration - [repo][acme-repo]
-* acme setup GO user sessions - [repo][acme-repo] | [code]
-* pcmdi9 admin / questions answering (with Jeff)
-* adding content to [uvcdat] / [aims] / [esgf] sites
+* work with Elo and John to stand up [acme] site at oral  
+  * acme complete akuna integration - [repo][acme-repo]
+  * acme setup GO user sessions - [repo][acme-repo] | [code]
 * ~~need to set up aims1 and aims2~~
 * ~~move all uvcdat software (site, packages, usage) from current uvcdat to aims 1~~ Charles
   * ~~point all uvcdat links to new server~~ Charles
@@ -17,8 +15,10 @@
 * back up and take down helene
 * back up and take down helene-backup vm
 * talk with Stephen about standing up askbot for esgf
-* admin support for [acme wiki][awiki]
 * publications site - [repo][prepo]  
+* pcmdi9 admin / questions answering (with Jeff)
+* adding content to [uvcdat] / [aims] / [esgf] sites
+* admin support for [acme wiki][awiki]
 * maintain aims software documentation on all the projects on our [wiki][aimswiki]
 * presentation / publications 
   * CSU Chico CS LLNL Sponsored Lunch (contact in August)
