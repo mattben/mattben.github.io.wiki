@@ -1,7 +1,4 @@
 * debug [aims2] esgf install (running but not accessible)
-* ~~recover artifactory jar files off of esgf vm~~ [artifactory]
-* moving [trac] from helene to kitt
-* CF website & CF documents - [old] | [new] | [repo]
 * [pcmdi11] re install 
 * work with Elo and John to stand up [acme] site at oral
 * acme complete akuna integration - [repo][acme-repo]
@@ -34,6 +31,10 @@
 **[Bootstrap][bootstrap]** *Bootstrap (front-end framework) is a free collection of tools for creating websites and web applications. It contains HTML and CSS-based design templates for typography, forms, buttons, navigation and other interface components, as well as optional JavaScript extensions.*
 
 ---
+
+* ~~recover artifactory jar files off of esgf vm~~ [artifactory]
+* ~~moving [trac] from helene to kitt~~
+* ~~CF website & CF documents - [old] | [new] | [repo]~~
    
 [aims]: http://aims.llnl.gov
 [aims2]: http://aims2.llnl.gov/esgf-node-manager
