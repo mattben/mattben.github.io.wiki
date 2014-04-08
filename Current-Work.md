@@ -8,6 +8,7 @@
   * ~~point all uvcdat links to new server~~ Charles
   * ~~backup and take down uvcdat vm~~ Charles
   * ~~stand up askbot on aims1 for uvcdat~~ Charles
+* finish prep for intern [repo][intern]
 * work with Elo and John to stand up [acme] site at oral  
   * acme complete akuna integration - [repo][acme-repo]
   * acme setup GO user sessions - [repo][acme-repo] | [code]
@@ -22,6 +23,7 @@
 * maintain aims software documentation on all the projects on our [wiki][aimswiki]
 * presentation / publications 
   * CSU Chico CS LLNL Sponsored Lunch (contact in August)
+  * Due date is June [url][allconf]
 * take another grad class in the fall quarter
 * all other duties assigned.
 
@@ -67,3 +69,5 @@
 [awiki]: http://cssefwiki.llnl.gov/tiki-index.php
 [prepo]: https://github.com/aims-group/publications-site
 [aimswiki]: http://aims.llnl.gov/wiki
+[allconf]: http://www.something.com
+[intern]: https://github.com/aims-group/intern
