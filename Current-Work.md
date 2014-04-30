@@ -8,14 +8,19 @@
   * ~~point all uvcdat links to new server~~ Charles
   * ~~backup and take down uvcdat vm~~ Charles
   * ~~stand up askbot on aims1 for uvcdat~~ Charles
+* ~~back up and take down helene~~
+* ~~back up and take down helene-backup vm~~
+* ~~bring up a new helene.llnl.gov~~
+* ~~back up and take down esgf vm~~
+* ~~talk with Stephen about standing up askbot for esgf~~
+* finish cdat site conversion
+* finish cf-conventions site conversion
+* cmor site conversion
+* update all jira project issues
 * finish prep for intern [repo][intern]
 * work with Elo and John to stand up [acme] site at oral  
   * acme complete akuna integration - [repo][acme-repo]
   * acme setup GO user sessions - [repo][acme-repo] | [code]
-* back up and take down esgf vm
-* back up and take down helene
-* back up and take down helene-backup vm
-* talk with Stephen about standing up askbot for esgf
 * publications site - [repo][prepo]  
 * pcmdi9 admin / questions answering (with Jeff)
 * adding content to [uvcdat] / [aims] / [esgf] sites
