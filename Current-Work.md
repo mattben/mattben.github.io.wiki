@@ -1,18 +1,3 @@
-* ~~debug [aims2] esgf install (running but not accessible)~~ [aims2]
-* ~~recover artifactory jar files off of esgf vm~~ [artifactory]
-* ~~moving [trac] from helene to kitt~~
-* ~~CF website & CF documents - [old] | [new] | [repo]~~
-* ~~[pcmdi11] re install~~ 
-* ~~need to set up aims1 and aims2~~
-* ~~move all uvcdat software (site, packages, usage) from current uvcdat to aims 1~~ Charles
-  * ~~point all uvcdat links to new server~~ Charles
-  * ~~backup and take down uvcdat vm~~ Charles
-  * ~~stand up askbot on aims1 for uvcdat~~ Charles
-* ~~back up and take down helene~~
-* ~~back up and take down helene-backup vm~~
-* ~~bring up a new helene.llnl.gov~~
-* ~~back up and take down esgf vm~~
-* ~~talk with Stephen about standing up askbot for esgf~~
 * finish cdat site conversion
 * finish cf-conventions site conversion
 * cmor site conversion
@@ -31,7 +16,21 @@
   * Due date is June [url][allconf]
 * take another grad class in the fall quarter
 * all other duties assigned.
-
+* ~~debug [aims2] esgf install (running but not accessible)~~ [aims2]
+* ~~recover artifactory jar files off of esgf vm~~ [artifactory]
+* ~~moving [trac] from helene to kitt~~
+* ~~CF website & CF documents - [old] | [new] | [repo]~~
+* ~~[pcmdi11] re install~~ 
+* ~~need to set up aims1 and aims2~~
+* ~~move all uvcdat software (site, packages, usage) from current uvcdat to aims 1~~ Charles
+  * ~~point all uvcdat links to new server~~ Charles
+  * ~~backup and take down uvcdat vm~~ Charles
+  * ~~stand up askbot on aims1 for uvcdat~~ Charles
+* ~~back up and take down helene~~
+* ~~back up and take down helene-backup vm~~
+* ~~bring up a new helene.llnl.gov~~
+* ~~back up and take down esgf vm~~
+* ~~talk with Stephen about standing up askbot for esgf~~
 ---
   
 **[Selenium][selenium]** *automates browsers. That's it. What you do with that power is entirely up to you. Primarily it is for automating web applications for testing purposes, but is certainly not limited to just that. Boring web-based administration tasks can (and should!) also be automated as well.*  
