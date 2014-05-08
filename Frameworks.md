@@ -8,12 +8,14 @@
 
 **[PhantomJS][phantomjs]** *PhantomJS is a headless WebKit scriptable with a JavaScript API. It has fast and native support for various web standards: DOM handling, CSS selector, JSON, Canvas, and SVG.*
 
-**[grunt][grunt]** *The Grunt ecosystem is huge and it's growing every day. With literally hundreds of plugins to choose from, you can use Grunt to automate just about anything with a minimum of effort. If someone hasn't already built what you need, authoring and publishing your own Grunt plugin to npm is a breeze.*
+**[Grunt][grunt]** *The Grunt ecosystem is huge and it's growing every day. With literally hundreds of plugins to choose from, you can use Grunt to automate just about anything with a minimum of effort. If someone hasn't already built what you need, authoring and publishing your own Grunt plugin to npm is a breeze.*
  
 **[Jasmine][jasmine]** *Jasmine is a behavior-driven development framework for testing JavaScript code. It does not depend on any other JavaScript frameworks. It does not require a DOM. And it has a clean, obvious syntax so that you can easily write tests. This guide is running against Jasmine version 2.0.0.*
 
 **[django][django]** *Django is a high-level Python Web framework that encourages rapid development and clean, pragmatic design.*
+
 ---
+
 [django]: https://www.djangoproject.com
 [selenium]: http://docs.seleniumhq.org
 [robot]: http://robotframework.org
