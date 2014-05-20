@@ -1,13 +1,22 @@
-* finish cdat site conversion
-* finish cf-conventions site conversion
-* cmor site conversion
+* finish paper for WCECS2014 **due July 2**
 * update all jira project issues
 * finish prep for intern [repo][intern]
+* rebuild uvcdat on [aims1]
+* meet with Renata about new ACME dutys
+* work with Stephen and new esgf-support team
+  * askbot
+  * email storage and archiving
+  * archive searching
+  * FAQS
+  * wiki
+* meet to charles for CMAKE crash course
+* work with Elo for UVIS transfer [aims1]
 * work with Elo and John to stand up [acme] site at oral  
   * acme complete akuna integration - [repo][acme-repo]
   * acme setup GO user sessions - [repo][acme-repo] | [code]
 * publications site - [repo][prepo]  
 * pcmdi9 admin / questions answering (with Jeff)
+* node manager [pcmdi11] [pcmdi9] [pcmdi7] [aims2]
 * adding content to [uvcdat] / [aims] / [esgf] sites
 * admin support for [acme wiki][awiki]
 * maintain aims software documentation on all the projects on our [wiki][aimswiki]
@@ -16,6 +25,12 @@
   * Due date is June [url][allconf]
 * take another grad class in the fall quarter
 * all other duties assigned.
+
+---
+
+* ~~finish cdat site conversion~~
+* ~~finish cf-conventions site conversion~~
+* ~~cmor site conversion~~
 * ~~debug [aims2] esgf install (running but not accessible)~~ [aims2]
 * ~~recover artifactory jar files off of esgf vm~~ [artifactory]
 * ~~moving [trac] from helene to kitt~~
