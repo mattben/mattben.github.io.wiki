@@ -1,7 +1,8 @@
 * finish paper for WCECS2014 **due July 2**
+ * waiting on edits from Dean
+ * draft 1.1 is complete
 * update all jira project issues
 * finish prep for intern [repo][intern]
-* rebuild uvcdat on [aims1]
 * meet with Renata about new ACME dutys
 * work with Stephen and new esgf-support team
   * askbot
@@ -28,6 +29,7 @@
 
 ---
 
+* ~~rebuild uvcdat on [aims1]~~
 * ~~finish cdat site conversion~~
 * ~~finish cf-conventions site conversion~~
 * ~~cmor site conversion~~
