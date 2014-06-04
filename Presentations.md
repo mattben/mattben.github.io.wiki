@@ -9,5 +9,5 @@ Date | Title | Event | Location | Attendees | Length (min)
 [5]: https://github.com/aims-group/publications-site 
 [4]: https://github.com/aims-group/publications-site 
 [3]: http://esgf.llnl.gov/wiki/ESGF-P2P-F2F-2012
-[2]: http://www.mattben.info/pdf/Tools.pdf
-[1]: http://www.mattben.info/pdf/shipItDay.pdf
+[2]: http://www.mattben.info/media/pdf/Tools.pdf
+[1]: http://www.mattben.info/media/pdf/shipItDay.pdf
