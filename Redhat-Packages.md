@@ -1,4 +1,3 @@
-
 * *software to install*
   - yum install git
   - yum install gd gd-devel php-gd
