@@ -1,8 +1,9 @@
-* finish paper for WCECS2014 **due July 2**
- * waiting on edits from Dean
- * draft 1.1 is complete
+* aims-dev.llnl.gov install apache and stand up aims-group internal site
+* esgf-dev.llnl.gov install and stand up a esgf devel node
+* aims1.llnl.gov install uvcdat and cdat web
+* aims2.llnl.gov install esgf stack
+* complete cf-conventions migration
 * update all jira project issues
-* finish prep for intern [repo][intern]
 * meet with Renata about new ACME dutys
 * work with Stephen and new esgf-support team
   * askbot
@@ -11,10 +12,7 @@
   * FAQS
   * wiki
 * meet to charles for CMAKE crash course
-* work with Elo for UVIS transfer [aims1]
-* work with Elo and John to stand up [acme] site at oral  
-  * acme complete akuna integration - [repo][acme-repo]
-  * acme setup GO user sessions - [repo][acme-repo] | [code]
+* work with Charles and John to stand up [acme] site at oral  
 * publications site - [repo][prepo]  
 * pcmdi9 admin / questions answering (with Jeff)
 * node manager [pcmdi11] [pcmdi9] [pcmdi7] [aims2]
@@ -29,6 +27,8 @@
 
 ---
 
+* ~~finish paper for WCECS2014 **due July 2**~~
+* ~~finish prep for intern [repo][intern]~~
 * ~~rebuild uvcdat on [aims1]~~
 * ~~finish cdat site conversion~~
 * ~~finish cf-conventions site conversion~~
