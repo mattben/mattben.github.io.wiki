@@ -2,6 +2,7 @@
 * esgf-dev.llnl.gov install and stand up a esgf devel node
 * aims1.llnl.gov install uvcdat and cdat web
 * aims2.llnl.gov install esgf stack
+* setup accounts at Argon and ORNL
 * complete cf-conventions migration
 * update all jira project issues
 * meet with Renata about new ACME dutys
