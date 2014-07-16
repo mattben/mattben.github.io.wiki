@@ -1,4 +1,3 @@
-* aims-dev.llnl.gov install apache and stand up aims-group internal site
 * esgf-dev.llnl.gov install and stand up a esgf devel node
 * aims1.llnl.gov install uvcdat and cdat web
 * aims2.llnl.gov install esgf stack
@@ -28,6 +27,7 @@
 
 ---
 
+* ~~aims-dev.llnl.gov install apache and stand up aims-group internal site~~
 * ~~finish paper for WCECS2014 **due July 2**~~
 * ~~finish prep for intern [repo][intern]~~
 * ~~rebuild uvcdat on [aims1]~~
