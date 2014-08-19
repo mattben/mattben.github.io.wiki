@@ -2,7 +2,6 @@
 * aims1.llnl.gov install uvcdat and cdat web
 * aims2.llnl.gov install esgf stack
 * setup accounts at Argon and ORNL
-
 * update all jira project issues
 * meet with Renata about new ACME dutys
 * work with Stephen and new esgf-support team
@@ -21,8 +20,7 @@
 * maintain aims software documentation on all the projects on our [wiki][aimswiki]
 * presentation / publications 
   * CSU Chico CS LLNL Sponsored Lunch (contact in August)
-  * Due date is June [url][allconf]
-* take another grad class in the fall quarter
+* take another grad class in the winter quarter
 * all other duties assigned.
 
 ---
@@ -82,6 +80,5 @@
 [awiki]: http://cssefwiki.llnl.gov/tiki-index.php
 [prepo]: https://github.com/aims-group/publications-site
 [aimswiki]: http://aims.llnl.gov/wiki
-[allconf]: http://www.something.com
 [intern]: https://github.com/aims-group/intern
 [cfconventions]: http://cfconventions.org
