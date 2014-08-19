@@ -2,7 +2,7 @@
 * aims1.llnl.gov install uvcdat and cdat web
 * aims2.llnl.gov install esgf stack
 * setup accounts at Argon and ORNL
-* complete cf-conventions migration
+
 * update all jira project issues
 * meet with Renata about new ACME dutys
 * work with Stephen and new esgf-support team
@@ -16,7 +16,7 @@
 * publications site - [repo][prepo]  
 * pcmdi9 admin / questions answering (with Jeff)
 * node manager [pcmdi11] [pcmdi9] [pcmdi7] [aims2]
-* adding content to [uvcdat] / [aims] / [esgf] sites
+* adding content to [uvcdat] / [aims] / [esgf] / [cfconventions] sites
 * admin support for [acme wiki][awiki]
 * maintain aims software documentation on all the projects on our [wiki][aimswiki]
 * presentation / publications 
@@ -26,7 +26,7 @@
 * all other duties assigned.
 
 ---
-
+* ~~complete cfconventions migration~~
 * ~~aims-dev.llnl.gov install apache and stand up aims-group internal site~~
 * ~~finish paper for WCECS2014 **due July 2**~~
 * ~~finish prep for intern [repo][intern]~~
@@ -84,3 +84,4 @@
 [aimswiki]: http://aims.llnl.gov/wiki
 [allconf]: http://www.something.com
 [intern]: https://github.com/aims-group/intern
+[cfconventions]: http://cfconventions.org
