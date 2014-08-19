@@ -38,10 +38,10 @@
 * ~~CF website & CF documents - [old] | [new] | [repo]~~
 * ~~[pcmdi11] re install~~ 
 * ~~need to set up aims1 and aims2~~
-* ~~move all uvcdat software (site, packages, usage) from current uvcdat to aims 1~~ Charles
-  * ~~point all uvcdat links to new server~~ Charles
-  * ~~backup and take down uvcdat vm~~ Charles
-  * ~~stand up askbot on aims1 for uvcdat~~ Charles
+* ~~move all uvcdat software (site, packages, usage) from current uvcdat to aims 1~~
+  * ~~point all uvcdat links to new server~~
+  * ~~backup and take down uvcdat vm~~
+  * ~~stand up askbot on aims1 for uvcdat~~
 * ~~back up and take down helene~~
 * ~~back up and take down helene-backup vm~~
 * ~~bring up a new helene.llnl.gov~~
