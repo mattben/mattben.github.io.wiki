@@ -1,3 +1,4 @@
+* create powerpoint for paper presentation 10/23/14
 * esgf-dev.llnl.gov install and stand up a esgf devel node
 * aims1.llnl.gov install uvcdat and cdat web
 * aims2.llnl.gov install esgf stack
