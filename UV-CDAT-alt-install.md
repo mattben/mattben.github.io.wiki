@@ -7,7 +7,7 @@
 
 **Installing pre-requestes**
 
-    brew install cmake gcc qt flex
+    brew install cmake gcc qt
 
 **! You must have Xcode and the Xcode command line tools installed !**
 
