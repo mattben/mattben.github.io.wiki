@@ -6,5 +6,7 @@ Building
 * Build Directory = ~/Build/uvcdat-14-08-25
 * Built Distention = /usr/local/uvcdat/14-08-25
 
+I had to do some `$PATH` corrections
+    
     sudo cmake ~/Projects/UV-CDAT/uvcdat -DCMACKE_INSTALL_PREFIX=/usr/local/uvcdat/14-08-25 -DGIT_PROTOCOL=http://
    
