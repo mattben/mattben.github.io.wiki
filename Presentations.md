@@ -1,4 +1,4 @@
-Date | Title | Event | Location | Attendees | Length (min)
+Title | Place | Event | Year
  --- | --- | --- | --- | --- | --- 
 12/04/13 | [publications-site][5] | ESGF UVCDAT F2F | Livermore Library | 95 | 10 
 11/25/13 | [Python Django Publications][4] | hackathon | LLNL | 45 | 10
