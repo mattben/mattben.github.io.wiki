@@ -12,8 +12,8 @@
 
 ### Research and Professional Experience:
 			
-|     |     |     |     |
-| --- | --- | --- | --- |
+|     |     |     |
+| --- | --- | --- |
 | 2012-Present | Computer Scientist, Lawrence Livermore National Laboratory | Developed software for the Analytics, Informatics, and Management Systems (AIMS) group. |
 | 2011-2012 | Computer Scientist, Lawrence Livermore National Laboratory | Developed software for the Information and Communication Services (ICS) team. |
 | 2010 | Software Developer, Active Corporation | Developed tools for the management team. |
