@@ -2,16 +2,16 @@
 <p>The Expanded format will remain unchanged for the 2020 season. Players should double-check what format is being used before choosing a deck to bring to their local events.</p>
 <p>The Expanded format for the 2020 season will consist of the following expansions:</p>
 <ul class="list">
-<li><p><a href="/us/pokemon-tcg/black-white/explore-and-watch/" target="_self"><em>Black &amp; White</em></a> and any expansions released afterward</p></li>
+<li><p><a href="https://www.pokemon.com/us/pokemon-tcg/black-white/explore-and-watch/" target="_self"><em>Black &amp; White</em></a> and any expansions released afterward</p></li>
 <li><p>Black Star Promo cards numbered BW01 and up, XY01 and up, and SM01 and up</p></li>
 <li>
 <p>Cards from the following products are also legal:</p>
 <ul class="list">
-<li><p><a href="/us/pokemon-tcg/generations/explore-and-watch/" target="_self"><em>Generations</em></a></p></li>
-<li><p><a href="/us/pokemon-tcg/double-crisis/explore-and-watch/" target="_self"><em>Double Crisis</em></a></p></li>
-<li><p><a href="/us/pokemon-tcg/dragon-vault/explore-and-watch/" target="_self"><em>Dragon Vault</em></a></p></li>
-<li><p><a href="/us/pokemon-tcg/shining-legends/explore-and-watch/" target="_self"><em>Shining Legends</em></a></p></li>
-<li><p><a href="/us/pokemon-tcg/dragon-majesty/explore-and-watch/" target="_self"><em>Dragon Majesty</em></a></p></li>
+<li><p><a href="https://www.pokemon.com/us/pokemon-tcg/generations/explore-and-watch/" target="_self"><em>Generations</em></a></p></li>
+<li><p><a href="https://www.pokemon.com/us/pokemon-tcg/double-crisis/explore-and-watch/" target="_self"><em>Double Crisis</em></a></p></li>
+<li><p><a href="https://www.pokemon.com/us/pokemon-tcg/dragon-vault/explore-and-watch/" target="_self"><em>Dragon Vault</em></a></p></li>
+<li><p><a href="https://www.pokemon.com/us/pokemon-tcg/shining-legends/explore-and-watch/" target="_self"><em>Shining Legends</em></a></p></li>
+<li><p><a href="https://www.pokemon.com/us/pokemon-tcg/dragon-majesty/explore-and-watch/" target="_self"><em>Dragon Majesty</em></a></p></li>
 <li><p>Pokemon TCG: <em>Detective Pikachu</em></p></li>
 <li><p><em>Black &amp; White</em> Trainer Kit and any Trainer Kits released afterward</p></li>
 <li><p>McDonald's Collection 2011 and later</p></li>
