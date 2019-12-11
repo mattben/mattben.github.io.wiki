@@ -1,0 +1,6 @@
+[Rules](https://assets.pokemon.com//assets/cms2/pdf/trading-card-game/rulebook/sm12_rulebook_en.pdf)
+[2020 Standard]()
+[2020 Expanded]()
+[2020 Banned]()
+[Expansions Table]()
+[Expansions Chart]()
