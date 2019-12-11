@@ -2,5 +2,4 @@
 * [2020 Standard](https://github.com/mattben/mattben.github.io/wiki/2020-Standard)
 * [2020 Expanded](https://github.com/mattben/mattben.github.io/wiki/2020-Exapnded)
 * [2020 Banned]()
-* [Expansions Table]()
-* [Expansions Chart]()
+* [All Expansion]()
