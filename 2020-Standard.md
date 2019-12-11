@@ -40,7 +40,7 @@
 <tr>
 <th> 77 </th>
 <td> 70 </td>
-<td> <a href="/wiki/File:SetSymbolUltra_Prism.png" class="image"><img alt="SetSymbolUltra Prism.png" src="https://cdn.bulbagarden.net/upload/thumb/b/b8/SetSymbolUltra_Prism.png/19px-SetSymbolUltra_Prism.png" width="19" height="19" srcset="//cdn.bulbagarden.net/upload/thumb/b/b8/SetSymbolUltra_Prism.png/29px-SetSymbolUltra_Prism.png 1.5x, //cdn.bulbagarden.net/upload/thumb/b/b8/SetSymbolUltra_Prism.png/38px-SetSymbolUltra_Prism.png 2x"></a></td>
+<td> <a href="/wiki/File:SetSymbolUltra_Prism.png" class="image"><img alt="SetSymbolUltra Prism.png" src="https://cdn.bulbagarden.net/upload/thumb/b/b8/SetSymbolUltra_Prism.png/19px-SetSymbolUltra_Prism.png" width="19" height="19"></a></td>
 <td> <a href="/wiki/Ultra_Prism_(TCG)" title="Ultra Prism (TCG)">Ultra Prism</a></td>
 <td> Ultra Sun/Ultra Moon</td>
 <td> 173<span class="explain" title="17 Secret cards, official count 156">*</span></td>
