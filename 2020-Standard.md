@@ -4,16 +4,16 @@
 <p>The 2020 season starts July 1, 2019, so players can get an early start on working toward the 2020 Pokemon World Championships. However, the rotation will not occur until August 15, 2019. Importantly, this means that the 2019 Pokemon World Championships, which take place August 16-18, will be the first major event to use the 2020 format and rules as currently listed. For other competitions taking place this summer, be sure to check the event's rules and regulations before attending.</p>
 <p>The Standard format for the 2020 season will consist of the following expansions:</p>
 <ul class="list">
-<li><p><em><a href="/us/pokemon-tcg/sun-moon-ultra-prism/explore-and-watch/" target="_self">Sun &amp; Moon-Ultra Prism</a> </em>and any expansions released afterward</p></li>
+<li><p><em><a href="https://www.pokemon.com/us/pokemon-tcg/sun-moon-ultra-prism/explore-and-watch/" target="_self">Sun &amp; Moon-Ultra Prism</a> </em>and any expansions released afterward</p></li>
 <li><p>Black Star Promo cards numbered SM94 and up</p></li>
 <li><p>Cards from the following products are alsolegal:</p>
 <ul class="list">
-<li><p><a href="/us/pokemon-tcg/dragon-majesty/explore-and-watch/" target="_self"><em>Dragon Majesty</em></a></p></li>
+<li><p><a href="https://www.pokemon.com/us/pokemon-tcg/dragon-majesty/explore-and-watch/" target="_self"><em>Dragon Majesty</em></a></p></li>
 <li><p>Pokemon TCG: <em>Detective Pikachu</em></p></li>
 </ul>
 </li>
 </ul>
-<p>Starting with the 2020 season, cards from McDonald's Collections will be legal in the Standard format if they're functionally identical to a card that is currently legal in the Standard format. For example, Magnemite (McDonald's Collection 2018, 8/12) is functionally the same card as <a rel="imagepopup" href="/us/pokemon-tcg/pokemon-cards/sm-series/sm5/80/" target="_self" src="https://assets.pokemon.com/assets/cms2/img/cards/web/SM5/SM5_EN_80.png" alt="Magnemite">Magnemite</a> from <em>Sun &amp; Moon-Ultra Prism</em>, so it can still be used in the Standard format.</p>
+<p>Starting with the 2020 season, cards from McDonald's Collections will be legal in the Standard format if they're functionally identical to a card that is currently legal in the Standard format. For example, Magnemite (McDonald's Collection 2018, 8/12) is functionally the same card as <a rel="imagepopup" href="https://www.pokemon.com/us/pokemon-tcg/pokemon-cards/sm-series/sm5/80/" target="_self" src="https://assets.pokemon.com/assets/cms2/img/cards/web/SM5/SM5_EN_80.png" alt="Magnemite">Magnemite</a> from <em>Sun &amp; Moon-Ultra Prism</em>, so it can still be used in the Standard format.</p>
 <p>New expansions become legal for tournament play on the third Friday of the month they are released.</p>
 </div>
 <h2>2020 Standard Table</h2>
@@ -29,72 +29,72 @@
 <tbody>
 <tr>
 <th> 77 </th>
-<td> <a href="/wiki/File:SetSymbolUltra_Prism.png" class="image"><img alt="SetSymbolUltra Prism.png" src="https://cdn.bulbagarden.net/upload/thumb/b/b8/SetSymbolUltra_Prism.png/19px-SetSymbolUltra_Prism.png" width="19" height="19"></a></td>
-<td> <a href="/wiki/Ultra_Prism_(TCG)" title="Ultra Prism (TCG)">Ultra Prism</a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/File:SetSymbolUltra_Prism.png" class="image"><img alt="SetSymbolUltra Prism.png" src="https://cdn.bulbagarden.net/upload/thumb/b/b8/SetSymbolUltra_Prism.png/19px-SetSymbolUltra_Prism.png" width="19" height="19"></a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/Ultra_Prism_(TCG)" title="Ultra Prism (TCG)">Ultra Prism</a></td>
 <td> 173<span class="explain" title="17 Secret cards, official count 156">*</span></td>
 <td> February 2, 2018</td>
 <td> UPR</td>
 </tr>
 <tr>
 <th> 78</th>
-<td> <a href="/wiki/File:SetSymbolForbidden_Light.png" class="image"><img alt="SetSymbolForbidden Light.png" src="https://cdn.bulbagarden.net/upload/thumb/8/8a/SetSymbolForbidden_Light.png/19px-SetSymbolForbidden_Light.png" width="19" height="19" srcset="//cdn.bulbagarden.net/upload/thumb/8/8a/SetSymbolForbidden_Light.png/29px-SetSymbolForbidden_Light.png 1.5x, //cdn.bulbagarden.net/upload/8/8a/SetSymbolForbidden_Light.png 2x"></a></td>
-<td> <a href="/wiki/Forbidden_Light_(TCG)" title="Forbidden Light (TCG)">Forbidden Light</a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/File:SetSymbolForbidden_Light.png" class="image"><img alt="SetSymbolForbidden Light.png" src="https://cdn.bulbagarden.net/upload/thumb/8/8a/SetSymbolForbidden_Light.png/19px-SetSymbolForbidden_Light.png" width="19" height="19" srcset="//cdn.bulbagarden.net/upload/thumb/8/8a/SetSymbolForbidden_Light.png/29px-SetSymbolForbidden_Light.png 1.5x, //cdn.bulbagarden.net/upload/8/8a/SetSymbolForbidden_Light.png 2x"></a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/Forbidden_Light_(TCG)" title="Forbidden Light (TCG)">Forbidden Light</a></td>
 <td> 146<span class="explain" title="15 Secret cards, official count 131">*</span></td>
 <td> May 4, 2018</td>
 <td> FLI</td>
 </tr>
 <tr>
 <th> 79</th>
-<td> <a href="/wiki/File:SetSymbolCelestial_Storm.png" class="image"><img alt="SetSymbolCelestial Storm.png" src="https://cdn.bulbagarden.net/upload/thumb/4/4a/SetSymbolCelestial_Storm.png/19px-SetSymbolCelestial_Storm.png" width="19" height="19" srcset="//cdn.bulbagarden.net/upload/thumb/4/4a/SetSymbolCelestial_Storm.png/29px-SetSymbolCelestial_Storm.png 1.5x, //cdn.bulbagarden.net/upload/thumb/4/4a/SetSymbolCelestial_Storm.png/38px-SetSymbolCelestial_Storm.png 2x"></a></td>
-<td> <a href="/wiki/Celestial_Storm_(TCG)" title="Celestial Storm (TCG)">Celestial Storm</a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/File:SetSymbolCelestial_Storm.png" class="image"><img alt="SetSymbolCelestial Storm.png" src="https://cdn.bulbagarden.net/upload/thumb/4/4a/SetSymbolCelestial_Storm.png/19px-SetSymbolCelestial_Storm.png" width="19" height="19" srcset="//cdn.bulbagarden.net/upload/thumb/4/4a/SetSymbolCelestial_Storm.png/29px-SetSymbolCelestial_Storm.png 1.5x, //cdn.bulbagarden.net/upload/thumb/4/4a/SetSymbolCelestial_Storm.png/38px-SetSymbolCelestial_Storm.png 2x"></a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/Celestial_Storm_(TCG)" title="Celestial Storm (TCG)">Celestial Storm</a></td>
 <td> 183<span class="explain" title="15 Secret cards, official count 168">*</span></td>
 <td> August 3, 2018</td>
 <td> CES</td>
 </tr>
 <tr>
 <th> 80</th>
-<td> <a href="/wiki/File:SetSymbolDragon_Majesty.png" class="image"><img alt="SetSymbolDragon Majesty.png" src="https://cdn.bulbagarden.net/upload/thumb/4/43/SetSymbolDragon_Majesty.png/19px-SetSymbolDragon_Majesty.png" width="19" height="19" srcset="//cdn.bulbagarden.net/upload/thumb/4/43/SetSymbolDragon_Majesty.png/29px-SetSymbolDragon_Majesty.png 1.5x, //cdn.bulbagarden.net/upload/4/43/SetSymbolDragon_Majesty.png 2x"></a></td>
-<td> <a href="/wiki/Dragon_Majesty_(TCG)" title="Dragon Majesty (TCG)">Dragon Majesty</a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/File:SetSymbolDragon_Majesty.png" class="image"><img alt="SetSymbolDragon Majesty.png" src="https://cdn.bulbagarden.net/upload/thumb/4/43/SetSymbolDragon_Majesty.png/19px-SetSymbolDragon_Majesty.png" width="19" height="19" srcset="//cdn.bulbagarden.net/upload/thumb/4/43/SetSymbolDragon_Majesty.png/29px-SetSymbolDragon_Majesty.png 1.5x, //cdn.bulbagarden.net/upload/4/43/SetSymbolDragon_Majesty.png 2x"></a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/Dragon_Majesty_(TCG)" title="Dragon Majesty (TCG)">Dragon Majesty</a></td>
 <td> 78<span class="explain" title="8 Secret cards, official count 70">*</span></td>
 <td> September 7, 2018</td>
 <td> DRM</td>
 </tr>
 <tr>
 <th> 81</th>
-<td> <a href="/wiki/File:SetSymbolLost_Thunder.png" class="image"><img alt="SetSymbolLost Thunder.png" src="https://cdn.bulbagarden.net/upload/thumb/c/c8/SetSymbolLost_Thunder.png/19px-SetSymbolLost_Thunder.png" width="19" height="19" srcset="//cdn.bulbagarden.net/upload/thumb/c/c8/SetSymbolLost_Thunder.png/29px-SetSymbolLost_Thunder.png 1.5x, //cdn.bulbagarden.net/upload/c/c8/SetSymbolLost_Thunder.png 2x"></a></td>
-<td> <a href="/wiki/Lost_Thunder_(TCG)" title="Lost Thunder (TCG)">Lost Thunder</a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/File:SetSymbolLost_Thunder.png" class="image"><img alt="SetSymbolLost Thunder.png" src="https://cdn.bulbagarden.net/upload/thumb/c/c8/SetSymbolLost_Thunder.png/19px-SetSymbolLost_Thunder.png" width="19" height="19" srcset="//cdn.bulbagarden.net/upload/thumb/c/c8/SetSymbolLost_Thunder.png/29px-SetSymbolLost_Thunder.png 1.5x, //cdn.bulbagarden.net/upload/c/c8/SetSymbolLost_Thunder.png 2x"></a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/Lost_Thunder_(TCG)" title="Lost Thunder (TCG)">Lost Thunder</a></td>
 <td> 236<span class="explain" title="22 Secret cards, official count 214">*</span></td>
 <td> November 2, 2018</td>
 <td> LOT</td>
 </tr>
 <tr>
 <th> 82</th>
-<td> <a href="/wiki/File:SetSymbolTeam_Up.png" class="image"><img alt="SetSymbolTeam Up.png" src="https://cdn.bulbagarden.net/upload/thumb/2/27/SetSymbolTeam_Up.png/19px-SetSymbolTeam_Up.png" width="19" height="19" srcset="//cdn.bulbagarden.net/upload/thumb/2/27/SetSymbolTeam_Up.png/29px-SetSymbolTeam_Up.png 1.5x, //cdn.bulbagarden.net/upload/2/27/SetSymbolTeam_Up.png 2x"></a></td>
-<td> <a href="/wiki/Team_Up_(TCG)" title="Team Up (TCG)">Team Up</a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/File:SetSymbolTeam_Up.png" class="image"><img alt="SetSymbolTeam Up.png" src="https://cdn.bulbagarden.net/upload/thumb/2/27/SetSymbolTeam_Up.png/19px-SetSymbolTeam_Up.png" width="19" height="19" srcset="//cdn.bulbagarden.net/upload/thumb/2/27/SetSymbolTeam_Up.png/29px-SetSymbolTeam_Up.png 1.5x, //cdn.bulbagarden.net/upload/2/27/SetSymbolTeam_Up.png 2x"></a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/Team_Up_(TCG)" title="Team Up (TCG)">Team Up</a></td>
 <td> 196<span class="explain" title="15 Secret cards, official count 181">*</span></td>
 <td> February 1, 2019</td>
 <td> TEU</td>
 </tr>
 <tr>
 <th></th>
-<td> <a href="/wiki/File:SetSymbolDetective_Pikachu.png" class="image"><img alt="SetSymbolDetective Pikachu.png" src="https://cdn.bulbagarden.net/upload/thumb/6/6a/SetSymbolDetective_Pikachu.png/19px-SetSymbolDetective_Pikachu.png" width="19" height="19" srcset="//cdn.bulbagarden.net/upload/thumb/6/6a/SetSymbolDetective_Pikachu.png/29px-SetSymbolDetective_Pikachu.png 1.5x, //cdn.bulbagarden.net/upload/thumb/6/6a/SetSymbolDetective_Pikachu.png/38px-SetSymbolDetective_Pikachu.png 2x"></a></td>
-<td> <a href="/wiki/Detective_Pikachu_(TCG)" title="Detective Pikachu (TCG)">Detective Pikachu</a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/File:SetSymbolDetective_Pikachu.png" class="image"><img alt="SetSymbolDetective Pikachu.png" src="https://cdn.bulbagarden.net/upload/thumb/6/6a/SetSymbolDetective_Pikachu.png/19px-SetSymbolDetective_Pikachu.png" width="19" height="19" srcset="//cdn.bulbagarden.net/upload/thumb/6/6a/SetSymbolDetective_Pikachu.png/29px-SetSymbolDetective_Pikachu.png 1.5x, //cdn.bulbagarden.net/upload/thumb/6/6a/SetSymbolDetective_Pikachu.png/38px-SetSymbolDetective_Pikachu.png 2x"></a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/Detective_Pikachu_(TCG)" title="Detective Pikachu (TCG)">Detective Pikachu</a></td>
 <td> 18</td>
 <td> March 29, 2019</td>
 <td> DET</td>
 </tr>
 <tr>
 <th> 83</th>
-<td> <a href="/wiki/File:SetSymbolUnbroken_Bonds.png" class="image"><img alt="SetSymbolUnbroken Bonds.png" src="https://cdn.bulbagarden.net/upload/thumb/e/eb/SetSymbolUnbroken_Bonds.png/19px-SetSymbolUnbroken_Bonds.png" width="19" height="19" srcset="//cdn.bulbagarden.net/upload/thumb/e/eb/SetSymbolUnbroken_Bonds.png/29px-SetSymbolUnbroken_Bonds.png 1.5x, //cdn.bulbagarden.net/upload/e/eb/SetSymbolUnbroken_Bonds.png 2x"></a></td>
-<td> <a href="/wiki/Unbroken_Bonds_(TCG)" title="Unbroken Bonds (TCG)">Unbroken Bonds</a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/File:SetSymbolUnbroken_Bonds.png" class="image"><img alt="SetSymbolUnbroken Bonds.png" src="https://cdn.bulbagarden.net/upload/thumb/e/eb/SetSymbolUnbroken_Bonds.png/19px-SetSymbolUnbroken_Bonds.png" width="19" height="19" srcset="//cdn.bulbagarden.net/upload/thumb/e/eb/SetSymbolUnbroken_Bonds.png/29px-SetSymbolUnbroken_Bonds.png 1.5x, //cdn.bulbagarden.net/upload/e/eb/SetSymbolUnbroken_Bonds.png 2x"></a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/Unbroken_Bonds_(TCG)" title="Unbroken Bonds (TCG)">Unbroken Bonds</a></td>
 <td> 234<span class="explain" title="20 Secret cards, official count 214">*</span></td>
 <td> May 3, 2019</td>
 <td> UNB</td>
 </tr>
 <tr>
 <th> 84</th>
-<td> <a href="/wiki/File:SetSymbolUnified_Minds.png" class="image"><img alt="SetSymbolUnified Minds.png" src="https://cdn.bulbagarden.net/upload/thumb/e/e5/SetSymbolUnified_Minds.png/19px-SetSymbolUnified_Minds.png" width="19" height="19" srcset="//cdn.bulbagarden.net/upload/thumb/e/e5/SetSymbolUnified_Minds.png/29px-SetSymbolUnified_Minds.png 1.5x, //cdn.bulbagarden.net/upload/e/e5/SetSymbolUnified_Minds.png 2x"></a></td>
-<td> <a href="/wiki/Unified_Minds_(TCG)" title="Unified Minds (TCG)">Unified Minds</a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/File:SetSymbolUnified_Minds.png" class="image"><img alt="SetSymbolUnified Minds.png" src="https://cdn.bulbagarden.net/upload/thumb/e/e5/SetSymbolUnified_Minds.png/19px-SetSymbolUnified_Minds.png" width="19" height="19" srcset="//cdn.bulbagarden.net/upload/thumb/e/e5/SetSymbolUnified_Minds.png/29px-SetSymbolUnified_Minds.png 1.5x, //cdn.bulbagarden.net/upload/e/e5/SetSymbolUnified_Minds.png 2x"></a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/Unified_Minds_(TCG)" title="Unified Minds (TCG)">Unified Minds</a></td>
 <td> 258<span class="explain" title="22 Secret cards, official count 236">*</span></td>
 <td> August 2, 2019</td>
 <td> UNM</td>
@@ -102,7 +102,7 @@
 <tr>
 <th> 85</th>
 <td></td>
-<td> <a href="/wiki/Hidden_Fates_(TCG)" title="Hidden Fates (TCG)">Hidden Fates</a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/Hidden_Fates_(TCG)" title="Hidden Fates (TCG)">Hidden Fates</a></td>
 <td> 163<span class="explain" title="1 Secret card, 94 in Shiny Vault, official count 68">*</span></td>
 <td> August 23, 2019</td>
 <td> HIF</td>
@@ -110,7 +110,7 @@
 <tr>
 <th> 86</th>
 <td></td>
-<td> <a href="/wiki/Cosmic_Eclipse_(TCG)" title="Cosmic Eclipse (TCG)">Cosmic Eclipse</a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/Cosmic_Eclipse_(TCG)" title="Cosmic Eclipse (TCG)">Cosmic Eclipse</a></td>
 <td> 271<span class="explain" title="12 Character cards, 23 Secret cards, official count 236">*</span></td>
 <td> November 1, 2019</td>
 <td> CEC</td>
@@ -118,7 +118,7 @@
 <tr>
 <th> 87</th>
 <td></td>
-<td> <a href="/wiki/Sword_%26_Shield_(TCG)" title="Sword &amp; Shield (TCG)">Sword &amp; Shield</a></td>
+<td> <a href="https://bulbapedia.bulbagarden.net/wiki/Sword_%26_Shield_(TCG)" title="Sword &amp; Shield (TCG)">Sword &amp; Shield</a></td>
 <td> 202+</td>
 <td> February 7, 2020</td>
 <td> SSH</td>
