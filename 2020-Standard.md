@@ -101,7 +101,9 @@
 </tr>
 <tr>
 <th> 85</th>
-<td></td>
+<td>
+<img alt="SetSymbolUnified Minds.png" src="https://images.pokemontcg.io/sm115/symbol.png"  width="19" height="19"/>
+</td>
 <td> <a href="https://bulbapedia.bulbagarden.net/wiki/Hidden_Fates_(TCG)" title="Hidden Fates (TCG)">Hidden Fates</a></td>
 <td> 163<span class="explain" title="1 Secret card, 94 in Shiny Vault, official count 68">*</span></td>
 <td> August 23, 2019</td>
@@ -109,7 +111,9 @@
 </tr>
 <tr>
 <th> 86</th>
-<td></td>
+<td>
+<img alt="SetSymbolUnified Minds.png" src="https://images.pokemontcg.io/sm12/symbol.png"  width="19" height="19"/>
+</td>
 <td> <a href="https://bulbapedia.bulbagarden.net/wiki/Cosmic_Eclipse_(TCG)" title="Cosmic Eclipse (TCG)">Cosmic Eclipse</a></td>
 <td> 271<span class="explain" title="12 Character cards, 23 Secret cards, official count 236">*</span></td>
 <td> November 1, 2019</td>
