@@ -1,6 +1,6 @@
 |     | Title              | Place       | Event                        | Year |
 | --- | ---                | ---         | ---                          | ---  |
-| 1.  | [ShitItDay]        | LLNL        | Hack-A-Thon                  | 2012 |
+| 1.  | [ShipItDay]        | LLNL        | Hack-A-Thon                  | 2012 |
 | 2.  | [Tools]            | LLNL        | SWING Tech Talk              | 2012 |
 | 3.  | [Chico]            | Chico       | Career Fair Pre Presentation | 2014 |
 | 4.  | [Dashboard]        | Livermore   | ESGF F2F Conference          | 2014 |
@@ -11,7 +11,7 @@
 | 9.  | [Interns]          | LLNL        | Intern Road Show             | 2016 |
 
 
-[ShitItDay]: http://mattben.info/media/Presentations/2012_Matthew-Harris-ShipItDay.pdf
+[ShipItDay]: http://mattben.info/media/Presentations/2012_Matthew-Harris-ShipItDay.pdf
 [Tools]:     http://mattben.info/media/Presentations/2012_Matthew_Harris_Tools.pdf
 [Chico]:     http://mattben.info/media/Presentations/2014_Matthew_Harris_Chico.pdf
 [Dashboard]: http://mattben.info/media/Presentations/2014_Matthew_Harris_Dashboard.pdf
